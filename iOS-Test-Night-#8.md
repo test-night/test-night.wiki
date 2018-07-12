@@ -1,5 +1,3 @@
-# iOS Test Night #8
-
 ## Connpassページ
 
 https://testnight.connpass.com/event/90959/
