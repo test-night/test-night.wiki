@@ -8,7 +8,7 @@ https://testnight.connpass.com/event/90959/
 
 |発表者|ヨミガナ|時間|発表タイトル|
 |------|-----|------|------|
-| tobi462 | トビ | 10分 |  |
+| tobi462 | トビ | 10分 | HTTP Stubライブラリ「Mockingjay」を使ってみた話 |
 | mkwrd |  | 10分 |  |
 | - |  | 5分 |  |
 | tamaki |  | 5分 |  |
