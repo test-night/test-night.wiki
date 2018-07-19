@@ -9,7 +9,7 @@ https://testnight.connpass.com/event/90959/
 |発表者|ヨミガナ|時間|発表タイトル|
 |------|-----|------|------|
 | Yusuke Hosonuma | ホソヌマ | 10分 | HTTP Stubライブラリ「Mockingjay」を使ってみた話 |
-| mkwrd |  | 10分 |  |
+| mkwrd |  | 10分 | 世界のカンファレンスから〜AppiumConf 2017 London～ iOS Test Night #8 Edition |
 | tamaki |  | 5分 |  |
 | nakasho |  | 5分 |  |
 | justin999 |  | 5分 |  |
