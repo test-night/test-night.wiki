@@ -8,12 +8,12 @@ https://testnight.connpass.com/event/90959/
 
 |発表者|ヨミガナ|時間|発表タイトル|
 |------|-----|------|------|
-| tobi462 | トビ | 10分 | HTTP Stubライブラリ「Mockingjay」を使ってみた話 |
+| Yusuke Hosonuma | トビ | 10分 | HTTP Stubライブラリ「Mockingjay」を使ってみた話 |
 | mkwrd |  | 10分 |  |
-| - |  | 5分 |  |
 | tamaki |  | 5分 |  |
 | nakasho |  | 5分 |  |
 | justin999 |  | 5分 |  |
+| ktanaka117 |  | 5分 |  |
 
 ## 欠席のご連絡
 
