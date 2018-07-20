@@ -10,7 +10,7 @@ https://testnight.connpass.com/event/90959/
 |------|-----|------|------|
 | Yusuke Hosonuma | ホソヌマ | 10分 | HTTP Stubライブラリ「Mockingjay」を使ってみた話 |
 | mkwrd | マーク ウォード | 10分 | 世界のカンファレンスから〜AppiumConf 2017 London～ iOS Test Night #8 Edition |
-| tamaki |  | 5分 |  |
+| tamaki | タマキ | 5分 | 「What's new in Testing」 |
 | nakasho |  | 5分 |  |
 | justin999 |  | 5分 |  |
 | ktanaka117 | ダンボータナカ | 5分 | 「あのイベントはすごいよ」と噂のWACATEがどうすごいのか、参加して確かめてきた |
