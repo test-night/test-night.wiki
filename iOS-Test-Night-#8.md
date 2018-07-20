@@ -13,7 +13,7 @@ https://testnight.connpass.com/event/90959/
 | tamaki |  | 5分 |  |
 | nakasho |  | 5分 |  |
 | justin999 |  | 5分 |  |
-| ktanaka117 |  | 5分 |  |
+| ktanaka117 | ダンボータナカ | 5分 | 「あのイベントはすごいよ」と噂のWACATEがどうすごいのか、参加して確かめてきた |
 
 ## 欠席のご連絡
 
