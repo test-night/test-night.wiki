@@ -12,7 +12,7 @@ https://testnight.connpass.com/event/90959/
 | mkwrd | マーク ウォード | 10分 | 世界のカンファレンスから〜AppiumConf 2017 London～ iOS Test Night #8 Edition |
 | tamaki | タマキ | 5分 | 「What's new in Testing」 |
 | nakasho | ナカショ | 5分 | Visual Studio App Center でUIテストを実行 |
-| justin999 |  | 5分 |  |
+| justin999 | ジャスティン | 5分 | テスト入門 ~ 何をテストすれば良いのかわからない人へ ~ |
 | ktanaka117 | ダンボータナカ | 5分 | 「あのイベントはすごいよ」と噂のWACATEがどうすごいのか、参加して確かめてきた |
 
 ## 欠席のご連絡
