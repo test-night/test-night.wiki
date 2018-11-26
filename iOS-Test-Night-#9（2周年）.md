@@ -12,7 +12,7 @@ https://testnight.connpass.com/event/102778/
 | rockname |  | 10分 |  |
 | nakasho | ナカショ | 5分 |  |
 | ktanaka117 | ダンボータナカ | 5分 |  |
-| kariad | | 5分 |  |
+| kariad | カリアド | 5分 |  |
 | fumiyasac |  | 5分 |  |
 
 ## 欠席のご連絡
