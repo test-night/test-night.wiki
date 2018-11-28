@@ -9,7 +9,7 @@ https://testnight.connpass.com/event/102778/
 |発表者|ヨミガナ|時間|発表タイトル|
 |------|-----|------|------|
 | 未定 | - | 10分 |  |
-| rockname | ロクネム | 10分 | ~BetterSpecsに学ぶ~Swiftにおける本当にRSpecライクなテストの書き方 |
+| rockname | ロクネム | 10分 | BetterSpecsに学ぶ Swiftにおける本当にRSpecライクなテストの書き方 |
 | nakasho | ナカショ | 5分 |  |
 | ktanaka117 | ダンボータナカ | 5分 |  |
 | kariad | カリアド | 5分 |  |
