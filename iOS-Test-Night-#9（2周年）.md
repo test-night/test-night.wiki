@@ -8,7 +8,7 @@ https://testnight.connpass.com/event/102778/
 
 |発表者|ヨミガナ|時間|発表タイトル|
 |------|-----|------|------|
-| 未定 | - | 10分 |  |
+| tobi462 | ホソヌマ | 10分 | XCTest（再）入門 |
 | rockname | ロクネム | 10分 | BetterSpecsに学ぶ Swiftにおける本当にRSpecライクなテストの書き方 |
 | nakasho | ナカショ | 5分 |  |
 | ktanaka117 | ダンボータナカ | 5分 |  |
