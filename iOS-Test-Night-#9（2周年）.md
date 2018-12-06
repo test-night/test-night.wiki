@@ -12,7 +12,7 @@ https://testnight.connpass.com/event/102778/
 | rockname | ロクネム | 10分 | BetterSpecsに学ぶ Swiftにおける本当にRSpecライクなテストの書き方 |
 | nakasho | ナカショ | 5分 |  |
 | ktanaka117 | ダンボータナカ | 5分 |  |
-| kariad | カリアド | 5分 |  |
+| kariad | カリアド | 5分 | 開発者として学ぶソフトウェアテスト |
 | fumiyasac |  | 5分 |  |
 
 ## 欠席のご連絡
