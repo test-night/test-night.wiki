@@ -11,9 +11,9 @@ https://testnight.connpass.com/event/102778/
 | tobi462 | ホソヌマ | 10分 | XCTest（再）入門 |
 | rockname | ロクネム | 10分 | BetterSpecsに学ぶ Swiftにおける本当にRSpecライクなテストの書き方 |
 | nakasho | ナカショ | 5分 | Azure PipelinesでiOSアプリのCI/CDを実現 |
-| ktanaka117 | ダンボータナカ | 5分 |  |
+| ktanaka117 | ダンボータナカ | 5分 | よく使うテストヘルパーの紹介 |
 | kariad | カリアド | 5分 | 開発者として学ぶソフトウェアテスト |
-| fumiyasac |  | 5分 |  |
+| fumiyasac | フミヤサック | 5分 | まずはできるところから始めるUnitTestとテストができる実装について |
 
 ## 欠席のご連絡
 
