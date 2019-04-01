@@ -1,0 +1,20 @@
+## Connpassページ
+
+https://testnight.connpass.com/event/119381/
+
+## 発表者一覧（敬称略）
+
+発表者の方は「ヨミガナ」と「発表タイトル」記入をお願いします。
+
+|発表者|ヨミガナ|時間|発表タイトル|
+|------|-----|------|------|
+| ぎぎにゃん | - | 15分 |  |
+| susieyy |  | 15分 |  |
+| imaizume |  | 5分（はじめて枠） |  |
+| AkihisaSengoku |  | 5分（はじめて枠） |  |
+| kariad | カリアド | 5分 |  |
+| 未定 |  | 5分 |  |
+
+## 欠席のご連絡
+
+[tobi462@twitter](https://twitter.com/tobi462)まで（DMでもOKです）、またはConnpassページへご連絡お願いします。
