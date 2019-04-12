@@ -12,7 +12,7 @@ https://testnight.connpass.com/event/119381/
 | 杉上 洋平 | スギガミ ヨウヘイ | 15分 | Snapshot Testing | 
 | imaizume | いまいずみ | 5分（はじめて枠） | (仮) アプリのテストをどう書けば良いか分からないあなたへ |
 | AkihisaSengoku | アキヒサセンゴク | 5分（はじめて枠） |  |
-| kariad | カリアド | 5分 |  |
+| kariad | カリアド | 5分 | Viewのテストどうやりますか?(仮) |
 | tobi462 | トビ | 5分 | Swift で ParameterizedTest をやってみた話 |
 
 ## 欠席のご連絡
