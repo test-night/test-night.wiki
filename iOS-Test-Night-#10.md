@@ -13,7 +13,7 @@ https://testnight.connpass.com/event/119381/
 | imaizume | いまいずみ | 5分（はじめて枠） | (仮) アプリのテストをどう書けば良いか分からないあなたへ |
 | AkihisaSengoku | アキヒサセンゴク | 5分（はじめて枠） |  |
 | kariad | カリアド | 5分 |  |
-| 未定 |  | 5分 |  |
+| tobi462 | トビ | 5分 | Swift で ParameterizedTest をやってみた話 |
 
 ## 欠席のご連絡
 
