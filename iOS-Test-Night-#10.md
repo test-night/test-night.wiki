@@ -11,7 +11,7 @@ https://testnight.connpass.com/event/119381/
 | ぎぎにゃん | - | 15分 |  |
 | 杉上 洋平 | スギガミ ヨウヘイ | 15分 | Snapshot Testing | 
 | imaizume | いまいずみ | 5分（はじめて枠） | (仮) アプリのテストをどう書けば良いか分からないあなたへ |
-| AkihisaSengoku | アキヒサセンゴク | 5分（はじめて枠） |  |
+| AkihisaSengoku | アキヒサセンゴク | 5分（はじめて枠） | RxSwiftのテスト入門 |
 | kariad | カリアド | 5分 | Viewのテストどうやりますか?(仮) |
 | tobi462 | トビ | 5分 | Swift で ParameterizedTest をやってみた話 |
 
