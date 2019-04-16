@@ -8,7 +8,7 @@ https://testnight.connpass.com/event/119381/
 
 |発表者|ヨミガナ|時間|発表タイトル|
 |------|-----|------|------|
-| ぎぎにゃん | - | 15分 |  |
+| ぎぎにゃん | - | 15分 | Azure Pipelines for iOS使ってみた |
 | 杉上 洋平 | スギガミ ヨウヘイ | 15分 | Snapshot Testing | 
 | imaizume | いまいずみ | 5分（はじめて枠） | (仮) アプリのテストをどう書けば良いか分からないあなたへ |
 | AkihisaSengoku | アキヒサセンゴク | 5分（はじめて枠） | RxSwiftのテスト入門 |
